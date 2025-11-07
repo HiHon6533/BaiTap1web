@@ -1,0 +1,4 @@
+com\mycompany\webbuoi2\resources\JakartaEE11Resource.class
+murach\business\User.class
+com\mycompany\webbuoi2\JakartaRestConfiguration.class
+murach\email\EmailListServlet.class
